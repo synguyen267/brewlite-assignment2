@@ -118,6 +118,10 @@ Chạy trong từng thư mục `apps/api` và `apps/web`:
 
 CI chạy chuỗi Install → Lint → Test → Build cho mỗi pull request. Pull request không được merge khi một bước thất bại.
 
+## Hình ảnh sản phẩm
+
+Hình minh họa đồ uống được tạo bằng mã và công cụ hỗ trợ AI, lưu trong `apps/web/public/products` (đường dẫn khai báo ở `apps/api/prisma/seed.js`). Dự án không dùng ảnh có bản quyền của bên thứ ba.
+
 ## Tài liệu
 
 - Yêu cầu: `docs/requirements/`
